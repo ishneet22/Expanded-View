@@ -1,6 +1,7 @@
 import React from 'react';
 import { Handle, Position } from 'reactflow';
 
+
 export default function MergeNode({ data }: any) {
     return (
         <div style={{ width: 1, height: 1, background: 'transparent' }}>
